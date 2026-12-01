@@ -530,7 +530,7 @@ wheels = [
 
 [[package]]
 name = "fava-dashboards"
-version = "2.0.2"
+version = "2.0.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beanquery" },
@@ -538,9 +538,9 @@ dependencies = [
     { name = "flask" },
     { name = "pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d7/93/b3d6b246355a3212db687f7412c34a3ac8d0e40daeb5be01de7b6acfeeb2/fava_dashboards-2.0.2.tar.gz", hash = "sha256:01aa4ed537280017605edf2a7c094f36ceabc2cdcf794ba8a7e110a3cd5d4aa6", size = 5399420, upload-time = "2026-08-15T11:55:07.448Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/80/42/52d65bac93ce105f2b117641cfe269b941968e471f5601525217b883b498/fava_dashboards-2.0.3.tar.gz", hash = "sha256:09b55d9fe7874559de80778890a292b26bd468574e4087303693eda238ce7fbb", size = 5368581, upload-time = "2026-11-18T23:14:26.073Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3e/61/79750c332ed0091977c4d7e3be3b7a0a8f5d3f73f8b09b19fd7ce95cf19b/fava_dashboards-2.0.2-py3-none-any.whl", hash = "sha256:b0b29b581cbe993998ab200f7cb9980b74a1010f545506600f59426b3697e80c", size = 1577954, upload-time = "2026-08-15T11:55:05.785Z" },
+    { url = "https://files.pythonhosted.org/packages/32/56/9b3bc9836bf743cac8003c54e2d64cbb8fb6a1626091673460fc70691e62/fava_dashboards-2.0.3-py3-none-any.whl", hash = "sha256:e8006a0ed80f7680b46d4aa4e62141d1f007c1e0e3bb0d94486161e291ef65b9", size = 1579134, upload-time = "2026-11-18T23:14:24.584Z" },
 ]
 
 [[package]]
@@ -1606,7 +1606,7 @@ wheels = [
 
 [[package]]
 name = "tariochbctools"
-version = "1.9.1"
+version = "1.9.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "awardwallet" },
@@ -1628,9 +1628,9 @@ dependencies = [
     { name = "undictify" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/92/d0/0ac35e22044a17fc545a994510c4edec09c3376228f93937a8181f6984ed/tariochbctools-1.9.1.tar.gz", hash = "sha256:77cacbdcdc6d10fe7729437350707c19ed6d3f7abcbadbad623351ca8690116d", size = 173978, upload-time = "2026-11-22T11:02:55.331Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e8/90/7d13e6ea07bdaa425890868f2377eece6f8077b632d9a60754f8116a7d87/tariochbctools-1.9.2.tar.gz", hash = "sha256:8aa6a6660e8ce2b8b95f530def9b9c281aba4c47954f1ed5d9c5c890a731f06c", size = 174047, upload-time = "2026-11-22T11:35:19.145Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fb/b3/869a88ea705d519171d4c11b37a4c66a91a6bb844a7efacde14a34ba4b75/tariochbctools-1.9.1-py3-none-any.whl", hash = "sha256:ba1139108e5ed65775a3419926f30ea08c26b0cb17d63773705e63a43b0f4790", size = 51117, upload-time = "2026-11-22T11:02:54.373Z" },
+    { url = "https://files.pythonhosted.org/packages/4f/34/5ba116ded47760e951a70ae7ea490e2389f750fa255e3f70ce80749f09c3/tariochbctools-1.9.2-py3-none-any.whl", hash = "sha256:ca561d9975ea9ee7f230cf1c333f6f1390fb375b08594d46138baceb8cfca3c4", size = 51118, upload-time = "2026-11-22T11:35:17.898Z" },
 ]
 
 [[package]]
