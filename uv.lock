@@ -530,17 +530,18 @@ wheels = [
 
 [[package]]
 name = "fava-dashboards"
-version = "2.0.3"
+version = "2.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beanquery" },
     { name = "fava" },
     { name = "flask" },
+    { name = "msgspec" },
     { name = "pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/80/42/52d65bac93ce105f2b117641cfe269b941968e471f5601525217b883b498/fava_dashboards-2.0.3.tar.gz", hash = "sha256:09b55d9fe7874559de80778890a292b26bd468574e4087303693eda238ce7fbb", size = 5368581, upload-time = "2026-11-18T23:14:26.073Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/13/44/c718bc1b96ee19f98f58b25085ec0a3812e7ef5eba32faa8d66c461a3596/fava_dashboards-2.1.0.tar.gz", hash = "sha256:9b506b127dee3442e7355934503a595068d58264ccd943e8e6c0272c4823e624", size = 5354605, upload-time = "2026-12-05T14:11:23.406Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/32/56/9b3bc9836bf743cac8003c54e2d64cbb8fb6a1626091673460fc70691e62/fava_dashboards-2.0.3-py3-none-any.whl", hash = "sha256:e8006a0ed80f7680b46d4aa4e62141d1f007c1e0e3bb0d94486161e291ef65b9", size = 1579134, upload-time = "2026-11-18T23:14:24.584Z" },
+    { url = "https://files.pythonhosted.org/packages/0a/40/a731629301c04c945c48a3fed13564f70f68a5a8c20324544a6ba94ffdf3/fava_dashboards-2.1.0-py3-none-any.whl", hash = "sha256:888b37e1c4654bb23167874412ecb924e3ba78d538af89f53b836be151647aae", size = 1580044, upload-time = "2026-12-05T14:11:21.997Z" },
 ]
 
 [[package]]
