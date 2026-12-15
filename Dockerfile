@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:0.13.13-python3.14-trixie-slim@sha256:5a81133c178ad30d16e45cf046d3ae4f28ca050d2858cdee8dd2a7b4cc83024e
+FROM ghcr.io/astral-sh/uv:0.13.15-python3.14-trixie-slim@sha256:7e6ab7c586d3c3f04c87402afbd6ff91173fc7b127f4ee76e89c57e95a7cfca6
 
 # The packages are installed into a virtual environment outside of the working directory (/), which stays
 # as it was for relative paths in BEANCOUNT_INPUT_FILE.
